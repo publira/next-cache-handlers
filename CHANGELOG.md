@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/publira/next-cache-handlers/compare/v1.1.1...v1.1.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency redis to v6.4.0 ([#247](https://github.com/publira/next-cache-handlers/issues/247)) ([e1f90bb](https://github.com/publira/next-cache-handlers/commit/e1f90bb5200534079afe1936347fb8bfe92be7d3))
+
 ## [1.1.1](https://github.com/publira/next-cache-handlers/compare/v1.1.0...v1.1.1) (2026-11-08)
 
 
