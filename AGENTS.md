@@ -19,7 +19,7 @@ This repository is a [Turborepo](https://turborepo.com/) monorepo managed with `
 - `pnpm check`: run the Ultracite lint and format checks.
 - `pnpm fix`: apply the Ultracite fixes.
 
-Run `pnpm check`, `pnpm typecheck`, and `pnpm test` before committing. The lefthook pre-commit hook runs `ultracite fix` on staged files, but it does not run the tests.
+Run `pnpm check`, `pnpm typecheck`, and `pnpm test` before committing. The lefthook pre-commit hook runs `ultracite fix` on staged files, but it does not run the tests. The `commit-msg` hook checks the message with commitlint and [`@publira/commitlint-config`](https://github.com/publira/commitlint-config/tree/main/packages/commitlint-config#readme), whose README lists the rules. When it rejects a message, correct it and commit again.
 
 ## Redis-compatible servers
 
