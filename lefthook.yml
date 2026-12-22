@@ -10,3 +10,11 @@ pre-commit:
         - "**/*.jsonc"
         - "**/*.css"
       stage_fixed: true
+
+commit-msg:
+  jobs:
+    - name: commitlint
+      run: pnpm exec commitlint --edit {1}
+      env:
+        # Makes the preset ask a coding agent for its Assisted-by trailer.
+        PUBLIRA_LOCAL_COMMIT: "1"
