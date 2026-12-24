@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://chachamaru.publira.dev/schemas/review-size/v1.json
+#
+# What a changed line of each file weighs in the size/* label that Chachamaru
+# gives a pull request. The first entry that matches a file wins, and a file
+# without a match weighs 1.
+weights:
+  # Lock files and release metadata: written by a tool, read by nobody.
+  - coefficient: 0
+    paths:
+      - pnpm-lock.yaml
+      - skills-lock.json
+      - .devcontainer/devcontainer-lock.json
+      - CHANGELOG.md
+      - .release-please-manifest.json
+  # Documentation.
+  - coefficient: 0.3
+    paths:
+      - "**/*.md"
+  # Unit, integration, and end-to-end tests.
+  - coefficient: 0.5
+    paths:
+      - "**/*.test.ts"
+      - e2e/**
+  # The example app, which is not published.
+  - coefficient: 0.7
+    paths:
+      - apps/example/**
