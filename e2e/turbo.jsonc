@@ -1,0 +1,12 @@
+{
+  "$schema": "../node_modules/turbo/schema.json",
+  "extends": ["//"],
+  "tasks": {
+    // This package generates no types. Inheriting `^build` here would pull the
+    // example app's `next build` into `typecheck`, where it clears `.next` while
+    // the app's own `next typegen` writes to it.
+    "typegen": {
+      "dependsOn": [],
+    },
+  },
+}
