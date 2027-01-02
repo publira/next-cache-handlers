@@ -16,7 +16,7 @@ services:
 
   app:
     init: true
-    image: ghcr.io/publira/base-images/publira-dev:2026.12.31@sha256:8f7fcdbee2b0fd7c4565f7df63d9394cac59d282d6fadc66ec8b1844d2d60ff9
+    image: ghcr.io/publira/base-images/publira-dev:2027.01.02@sha256:34d47fdaecd5940010ac5c81d8ca5cd19e410e6c3240bec58e274abdedf7ca43
     command: sleep infinity
     volumes:
       - ..:/workspaces:cached
